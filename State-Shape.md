@@ -2,8 +2,18 @@
 {
 	entities: {
 		users: {
-                    1: { id: 1, fname: "Martin", email: "Martin@gmail.com", city_name: "San Francisco"},
-                    2: { id: 2, fname: "Rosa", email: "Rosa@gmail.com", city_name: "New York"},
+                    1: { 
+                          id: 1, 
+                          fname: "Martin", 
+                          email: "Martin@gmail.com", 
+                          city_name: "San Francisco"
+                       },
+                    2: { 
+                          id: 2, 
+                          fname: "Rosa", 
+                          email: "Rosa@gmail.com", 
+                          city_name: "New York"
+                       },
                     3: { id: 3, fname: "Alex", email: "Alex@gmail.com", city_name: "San Francisco"},
                     4: { id: 4, fname: "Sandra", email: "Sandra@gmail.com", city_name: "New York"}
              },
