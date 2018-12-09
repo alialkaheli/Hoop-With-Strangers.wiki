@@ -1,5 +1,5 @@
 Welcome to the Tea-With-Strangers wiki!
 #TeaWithStrangers proposal
 
-+[Schema](schema)
-+[Sample State](sample state)
++ [Schema](schema)
++ [Sample State](sample-state)
