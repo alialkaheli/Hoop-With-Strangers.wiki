@@ -2,6 +2,6 @@ Welcome to the Tea-With-Strangers wiki!
 #TeaWithStrangers proposal
 
 + [Schema](Schema)
-+ [Sample State](sample-state)
++ [State Shape](state shape)
 + [Routes](routes)
-+ [MVP List](mvp-lists)
++ [MVP List](mvp lists)
