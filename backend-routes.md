@@ -1,5 +1,4 @@
 
-## Backend Routes
 
 ## `users`
 + `post`     /api/users ->        Sign up
@@ -20,12 +19,3 @@
 + post     /api/reservation  ->  adds user to the event
 + delete   /api/reservation  ->  remove user from the event
 
-
-## Frontend Routes
-
-+ /login
-+ /signup
-+ /users/:id   ->    user info
-+ /cities      ->    shows all cities
-+ /events/:id  ->    shows event
-+ /event/:id/edit -> edit the event (if user is the admin)
