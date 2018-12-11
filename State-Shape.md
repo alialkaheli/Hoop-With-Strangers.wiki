@@ -40,7 +40,7 @@
                 1: { 
                     id: 1, 
                     date: "Fri, Dec 7", 
-                    time: 12:30, 
+                    time: "12:30", 
                     address: "399 West Broadway", 
                     userId: 2, 
                     cityId: 2
@@ -48,7 +48,7 @@
                 2: { 
                     id: 2, 
                     date: "Sat Dec 8", 
-                    time: 5:30, 
+                    time: "5:30", 
                     address: "699 Delancey St", 
                     userId: 3, 
                     cityId: 1
