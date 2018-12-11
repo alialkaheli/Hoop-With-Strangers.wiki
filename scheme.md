@@ -37,6 +37,6 @@ column name    | data type    |   details
 ---------------|--------------|----------------------------
 `id`             | integer     | not null, primary key
 `event_id`      | string      | not null, indexed, foreign key(events table)
-`user_id`       | string      | not null, indexed, foreign key(users table)
+`group_id`      | string      | not null, indexed, foreign key(users table)
 `created_at`     | datetime    | not null
 `updated_at`     | datetime     | not null
