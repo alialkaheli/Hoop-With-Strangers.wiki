@@ -1,10 +1,10 @@
 
 Our components are organized as follows:
-+ Root
-   + App
-     + navBar
-     + hoopWithStranger
-     + footer
++ `Root`
+   + `App`
+     + `navBar`
+     + `hoopWithStranger`
+     + `footer`
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`
 + `/login`
