@@ -19,7 +19,7 @@ column name    | data type    |   details
 `created_at`     | datetime    | not null
 `updated_at`     | datetime     | not null
 
-## `Events 
+## `Events` 
 column name    | data type    |   details
 ---------------|--------------|----------------------------
 `id`             | integer     | not null, primary key
@@ -27,8 +27,8 @@ column name    | data type    |   details
 `time`          | string      | not null
 `address`       | string      | not null
 `description`  | string      | not null
-`user_id`      | integer      | not null, indexed
-`city_id`      | integer      | not null, indexed
+`user_id`      | integer      | not null, indexed, foreign key(user table)
+`city_id`      | integer      | not null, indexed, foreign key(cities table)
 `created_at`     | datetime    | not null
 `updated_at`     | datetime     | not null
 
@@ -36,7 +36,7 @@ column name    | data type    |   details
 column name    | data type    |   details
 ---------------|--------------|----------------------------
 `id`             | integer     | not null, primary key
-`event_id`      | string      | not null, indexed
-`group_id`       | string      | not null, indexed
+`event_id`      | string      | not null, indexed, foreign key(events table)
+`user_id`       | string      | not null, indexed, foreign key(users table)
 `created_at`     | datetime    | not null
 `updated_at`     | datetime     | not null
