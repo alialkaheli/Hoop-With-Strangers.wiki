@@ -1,5 +1,5 @@
-Welcome to the Tea-With-Strangers wiki!
-#TeaWithStrangers proposal
+Welcome to the Hoop-With-Strangers wiki!
+#HoopWithStrangers proposal
 
 + [Schema](scheme)
 + [State Shape](state-shape)
