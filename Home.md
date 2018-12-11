@@ -3,5 +3,6 @@ Welcome to the Hoop-With-Strangers wiki!
 
 + [Schema](scheme)
 + [State Shape](state-shape)
-+ [Routes](routes)
++ [Backend Routes](backend-routes)
++ [Frontend Routes](frontend-routes)
 + [MVP List](mvp-list)
