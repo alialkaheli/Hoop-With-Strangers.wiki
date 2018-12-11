@@ -1,21 +1,23 @@
 
 
 ## `users`
-+ `post`     /api/users ->        Sign up
-+ `post`     /api/session   ->    Sign in
-+ `delete`   /api/session/:id  -> logout
++ `POST /api/users` ->        Sign up
+
+## `session`
++ `POST /api/session`   ->    Sign in
++ `DELETE /api/session/:user_id`  -> logout
 
 ## `events`
-+ `get`      /api/event/:id  ->  get event
-+ `post`     /api/event    ->    create an event
-+ `patch`    /api/event/:id  ->  update an event
-+ `delete`   /api/event/:id  ->  delete an event
++ `GET /api/event/:events_id`  ->  get event
++ `POST /api/event`   ->    create an event
++ `PATCH /api/event/:events_id`  ->  update an event
++ `DELETE /api/event/:events_id`  ->  delete an event
 
 
 ## `cities`
-+ get       /api/cities   ->     shows all cities(SF, NY, LA)
++ `GET /api/cities`   ->     shows all cities(SF, NY, LA)
 
-## `reservation
-+ post     /api/reservation  ->  adds user to the event
-+ delete   /api/reservation  ->  remove user from the event
+## `reservation`
++ `POST /api/reservation`  ->  adds user to the event
++ `DELETE /api/reservation`  ->  remove user from the event
 
