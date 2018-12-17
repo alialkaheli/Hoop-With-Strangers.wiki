@@ -32,7 +32,7 @@ column name    | data type    |   details
 `created_at`     | datetime    | not null
 `updated_at`     | datetime     | not null
 
-## Join
+## Join_table
 column name    | data type    |   details
 ---------------|--------------|----------------------------
 `id`             | integer     | not null, primary key
