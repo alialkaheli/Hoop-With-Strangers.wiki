@@ -6,15 +6,16 @@
       - [ ] able to login,
       - [ ] able to sign up
       - [ ] demo login 
-3. Cities - shows list of clickable cities, that navigates to its section, (12/13/18), 2 days 
-      - [ ] have cities on homepage
-      - [ ] page navigates you to the city section when clicked
+
+3. Events (creating) - user able to create an event, (12/15/18), 1 day
+      - [ ] user can create an event
+      - [ ] event is shown in the city section
       - [ ] Adequate styling
       - [ ] Smooth, bug-free navigation
       - [ ] Adequate and appropriate seeds to demonstrate the feature
-4. Events (creating) - user able to create an event, (12/15/18), 1 day
-      - [ ] user can create an event
-      - [ ] event is shown in the city section
+4. Cities - shows list of clickable cities, that navigates to its section, (12/13/18), 2 days 
+      - [ ] have cities on homepage
+      - [ ] page navigates you to the city section when clicked
       - [ ] Adequate styling
       - [ ] Smooth, bug-free navigation
       - [ ] Adequate and appropriate seeds to demonstrate the feature
